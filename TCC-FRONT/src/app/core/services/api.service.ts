@@ -56,7 +56,7 @@ export class ApiService {
 
   // ---------- Sistema ----------
   sistemaInfo(): Observable<SistemaInfo> {
-    return this.http.get<SistemaInfo>(`${API}/sistema/info`);
+    return this.http.get<SistemaInfo>(`${API}/sistema/info`, comErroNaTela());
   }
 
   culturas(): Observable<Cultura[]> {
